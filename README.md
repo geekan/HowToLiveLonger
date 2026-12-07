@@ -21,3 +21,5 @@ npx skills add geekan/HowToLiveLonger --skill howtolivelonger
 Reads the [research JSON](data/evidence.json) and answers with study sources.
 
 [Contribute](CONTRIBUTING.md) · [License](LICENSE)
+
+- [Europe PMC Life Sciences MCP](https://mcpstamp.com/free-servers/europepmc-life-sciences-mcp/) lets AI agents search peer-reviewed biomedical papers and citations with zero API key setup.
